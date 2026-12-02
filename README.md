@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/65BinaryTreeFinalAlgorithmProblem` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBinaryTreeFinalAlgorithmProblem`](https://github.com/YuZhangWang/CppBinaryTreeFinalAlgorithmProblem) |
-| 配套博客 | [Binary Tree Final Algorithm Problem](https://yuzhang.wang/project-cpp-binary-tree-final-algorithm-problem/) |
+| 配套博客 | [Binary Tree Final Algorithm Problem](https://yuzhang.wang/178-cpp-binary-tree-final-algorithm-problem/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void BinaryTree::Create(BinaryTreeNode*& T)
 
 ## 相关文章
 
-- 博客文章：[Binary Tree Final Algorithm Problem](https://yuzhang.wang/project-cpp-binary-tree-final-algorithm-problem/)
+- 博客文章：[Binary Tree Final Algorithm Problem](https://yuzhang.wang/178-cpp-binary-tree-final-algorithm-problem/)
 - GitHub 仓库：[CppBinaryTreeFinalAlgorithmProblem](https://github.com/YuZhangWang/CppBinaryTreeFinalAlgorithmProblem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
